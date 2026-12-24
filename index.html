@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneySteps | Personal Finance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>MoneySteps</h2>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#income">Income</a>
+            <a href="#expenses">Expenses</a>
+            <a href="#savings">Savings</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Take Control of Your Money.</h1>
+            <p>Track your income, manage expenses, and build your savings.</p>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <div class="card">
+                <h3>Total Balance</h3>
+                <p id="balance">$0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <p id="income-total">$0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="expense-total">$0.00</p>
+            </div>
+        </section>
+
+        <section class="tracker">
+            <h2>Add a Transaction</h2>
+
+            <form id="transaction-form">
+                <input type="text" id="description"
+                    placeholder="Description" required>
+
+                <input type="number" id="amount"
+                    placeholder="Amount" min="0.01" step="0.01" required>
+
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <section class="transactions">
+            <h2>Recent Transactions</h2>
+            <ul id="transaction-list"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MoneySteps © 2026 | Take control of your financial future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
